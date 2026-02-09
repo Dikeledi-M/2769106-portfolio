@@ -1,0 +1,1 @@
+I have so far learned what web development is and how it relates to Software design. I have learned how to create a new Github repository and what it actually means to clone to local machine. I have also learned how to work with the files I have cloned on my local machine
